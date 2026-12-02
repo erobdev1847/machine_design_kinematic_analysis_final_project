@@ -1,0 +1,12 @@
+{
+  "source": "Autodesk Fusion browser session, gh_beam_engine / Grasshopper - completed motion assembly, Properties > Physical, 30 November 2026",
+  "units": {"mass":"g","volume":"mm^3","coordinate":"mm","centroidal_Izz":"g mm^2"},
+  "rows": {
+    "2":{"name":"03 Radius rod B-C","mass":0.032,"volume":4.014,"cg":[3.775,-0.853,1.069],"origin":[0,0,0],"Izz":0.178},
+    "3":{"name":"02 Beam D-C-E","mass":0.263,"volume":33.504,"cg":[12.763,-1.231,0.317],"origin":[0.529,1.553,0],"Izz":16.542},
+    "4":{"name":"04 Rocker A-E","mass":0.086,"volume":10.994,"cg":[25.763,-10.991,1.069],"origin":[0.484,0.563,0],"Izz":3.562},
+    "5":{"name":"05 Connecting rod J-C","mass":0.087,"volume":11.037,"cg":[5.850,-12.537,-0.519],"origin":[0.620,1.741,0],"Izz":3.604},
+    "6":{"name":"06 Input crank O-J","mass":0.026,"volume":3.319,"cg":[5.510,-22.487,-1.246],"origin":[13.224,0.309,0],"Izz":0.047},
+    "7":{"name":"07 Piston and slotted crosshead","mass":0.153,"volume":19.430,"cg":[-0.112,-14.835,1.897],"origin":[0,1.567,0],"Izz":7.061}
+  }
+}
